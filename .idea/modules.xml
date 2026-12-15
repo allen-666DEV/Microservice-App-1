@@ -2,7 +2,15 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/.idea/ProductService.iml" filepath="$PROJECT_DIR$/.idea/ProductService.iml" />
+=======
+<<<<<<< HEAD
+      <module fileurl="file://$PROJECT_DIR$/.idea/OrderService.iml" filepath="$PROJECT_DIR$/.idea/OrderService.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/UserService.iml" filepath="$PROJECT_DIR$/.idea/UserService.iml" />
+>>>>>>> 186c07d (user service code complete)
+>>>>>>> origin/main
     </modules>
   </component>
 </project>
